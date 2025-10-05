@@ -1,0 +1,1 @@
+![注意事項](https://github.com/lkk9898969/chinese_mod/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)
