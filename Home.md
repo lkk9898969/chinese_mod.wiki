@@ -1,1 +1,1 @@
-Welcome to the chinese_mod wiki!
+# [安裝方式說明](https://github.com/lkk9898969/chinese_mod/wiki/%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F%E8%AA%AA%E6%98%8E)
